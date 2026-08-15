@@ -1,4 +1,4 @@
-# Sales Intelligence Hub - Beginner Demo
+# Sales Intelligence Hub
 
 ## 1. Put these files in the same folder
 
